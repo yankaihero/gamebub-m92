@@ -1,0 +1,20 @@
+{
+  "settings": [
+    {
+      "id": 1,
+      "label": "Audio Filter",
+      "address": "0x00001004",
+      "type": "list",
+      "items": [
+        {
+          "label": "Off",
+          "value": "0x0"
+        },
+        {
+          "label": "On",
+          "value": "0x1"
+        }
+      ]
+    }
+  ]
+}

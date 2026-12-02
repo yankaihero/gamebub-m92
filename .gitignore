@@ -1,0 +1,27 @@
+# Build outputs & Mill cache
+build/
+out/
+.mill/
+
+# Logs & Vivado temp files
+*.log
+*.jou
+*.str
+*.dcp
+*.bit
+*.bin
+*.xsa
+.Xil/
+
+# ROMs & Archives
+*.m92
+*.rom
+*.zip
+*.7z
+
+# OS & Editor
+.DS_Store
+Thumbs.db
+__pycache__/
+*.pyc
+*.bak
