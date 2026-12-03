@@ -23,3 +23,17 @@ Port of the Irem M92 arcade FPGA core (based on the MiSTer M92 core) to the **Ga
 
 ## Pre-built Bitstream
 Download `M92Core-gamebub_rev4.bit` from the **Releases** page and place it in your SD card under `cores/yank.m92/`.
+
+## Preparing ROMs (`.m92`)
+
+Game Bub uses the `.m92` extension to associate Irem M92 games with this core. The binary layout is identical to MiSTer / Analogue Pocket `.rom` files (standard `<rom index="0">` output from `.mra`, no custom header).
+
+### Using `tools/mra2m92.py`
+1. Obtain the MiSTer `.mra` file(s) from [Arcade-IremM92_MiSTer](https://github.com/MiSTer-devel/Arcade-IremM92_MiSTer) and the matching MAME `.zip` ROM sets.
+2. Run the included Python 3 script (supports converting a single `.mra` file or an entire folder):
+```bash
+python3 tools/mra2m92.py <mra_file_or_dir> <mame_zip_dir> [output_dir]
+```
+3. Copy the generated `.m92` file(s) to your Game Bub SD card.
+
+*(Tip: Existing Analogue Pocket Irem M92 `.rom` files can be used directly by renaming the extension to `.m92`.)*
