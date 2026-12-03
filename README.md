@@ -28,6 +28,11 @@ Download `M92Core-gamebub_rev4.bit` from the **Releases** page and place it in y
 
 Game Bub uses the `.m92` extension to associate Irem M92 games with this core. The binary layout is identical to MiSTer / Analogue Pocket `.rom` files (standard `<rom index="0">` output from `.mra`, no custom header).
 
+### Windows (No Python Required — Recommended)
+1. Download `tools/convert_m92.bat`.
+2. Place `convert_m92.bat`, your MiSTer `.mra` file(s), and the matching MAME `.zip` ROM sets into the same folder.
+3. Double-click `convert_m92.bat`. The converted `.m92` files will be generated in a `rom/` subfolder automatically.
+
 ### Using `tools/mra2m92.py`
 1. Obtain the MiSTer `.mra` file(s) from [Arcade-IremM92_MiSTer](https://github.com/MiSTer-devel/Arcade-IremM92_MiSTer) and the matching MAME `.zip` ROM sets.
 2. Run the included Python 3 script (supports converting a single `.mra` file or an entire folder):
